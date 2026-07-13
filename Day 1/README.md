@@ -1,7 +1,3 @@
-That's actually normal. The code only makes sense after you imagine **real people doing real jobs**. Let's forget Python for a moment.
-
----
-
 # Real World Example: Pizza Restaurant 🍕
 
 Imagine you own a pizza restaurant.
